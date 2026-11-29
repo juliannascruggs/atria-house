@@ -26,11 +26,9 @@ figure.hd img{height:min(62vw,560px)}
 .tag{position:absolute;top:8px;right:8px;font:600 12px system-ui;background:rgba(239,228,211,.94);border-radius:999px;padding:5px 9px}
 figcaption{font:12px/1.4 system-ui;padding:7px 10px;opacity:.8}figcaption a{color:inherit}
 .ai{font-weight:600;background:var(--cocoa);color:var(--bone);border-radius:999px;padding:1px 6px}
-.sw{display:inline-flex;gap:10px;align-items:center;background:#fff;border-radius:10px;padding:8px 12px;font:13px system-ui}
-.sw i{width:38px;height:38px;border-radius:8px;display:block}
 #lb{position:fixed;inset:0;background:rgba(20,14,12,.92);display:none;align-items:center;justify-content:center;z-index:9}
 #lb.on{display:flex}#lb img{max-width:96vw;max-height:92vh;border-radius:6px}
-</style></head><body>
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:20px}.sw{position:relative;cursor:pointer;background:#fff;border-radius:8px;overflow:hidden;font:14px/1.3 system-ui}.sw i{display:block;height:110px}.sw span:not(.badge){display:block;padding:10px 12px}.rooms{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:20px}.room{background:#fff;border-radius:8px;padding:16px;font:15px/1.5 system-ui}.bar{display:flex;height:48px;border-radius:6px;overflow:hidden;margin-bottom:10px}.bar i{flex:1}.badge{position:absolute;top:8px;right:8px;font:600 13px/1 system-ui;line-height:1;background:rgba(239,228,211,.94);color:#4B332B;border-radius:999px;padding:6px 9px;pointer-events:none}.k{font:600 12px/1 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#BF8B36;margin-bottom:14px}</style></head><body>
 <header><h1>Atria House · the yeses</h1>
 <p class="lede">Every photo and color Nick rated Fuck yes or Kind of yes, in one place: 31 Fuck yes and 49 Kind of yes. All the no's are left out. Fuck yes comes first in each group.</p></header>
 <nav><div><a href="#likes">What he likes</a><a href="#nos">What the no's share</a><a href="#colors">Colors</a><a href="#g-Nosara">Nosara</a><a href="#g-Ibiza">Ibiza</a><a href="#g-Havan">Havan</a><a href="#g-Rooms">Room ideas</a><a href="#prompt">ChatGPT prompt</a></div></nav>
@@ -123,7 +121,28 @@ figcaption{font:12px/1.4 system-ui;padding:7px 10px;opacity:.8}figcaption a{colo
 <li>Cluttered or bohemian shelves of pottery and basket plates</li>
 <li>Muddy burnt orange (the one dislike you told me directly)</li>
 </ul></div></section>
-<section id="colors"><h2>Colors</h2><div class="sw"><i style="background:#8699A5"></i><span>👍 Kind of yes<br><small>#8699A5</small></span></div></section>
+<section id="colors">
+<div class="k">The palette</div>
+<h2>Nine colors</h2>
+<p class="lede">Bone is the base. Each room takes two or three of the others.</p>
+<div class="pal">
+<div class="sw"><i style="background:#EFE4D3;border-bottom:1px solid #e2d6c3"></i><span><b>Bone</b><br>#EFE4D3</span></div>
+<div class="sw"><i style="background:#B09C8A"></i><span><b>Mushroom</b><br>#B09C8A</span></div>
+<div class="sw"><i style="background:#C8603A"></i><span><b>Terracotta</b><br>#C8603A</span></div>
+<div class="sw"><i style="background:#BF8B36"></i><span><b>Ochre</b><br>#BF8B36</span></div>
+<div class="sw"><i style="background:#4B332B"></i><span><b>Dark cocoa</b><br>#4B332B</span></div>
+<div class="sw"><i style="background:#B0201B"></i><span><b>Red</b><br>#B0201B</span></div>
+<div class="sw"><i style="background:#4F7A45"></i><span><b>Green</b><br>#4F7A45</span></div>
+<div class="sw"><i style="background:#8699A5"></i><span><b>Blue</b><br>#8699A5</span><span class="badge">👍 Kind of yes</span></div>
+<div class="sw"><i style="background:#53726C"></i><span><b>Teal tile</b><br>#53726C</span></div>
+</div>
+<div class="rooms">
+<div class="room"><div class="bar"><i style="background:#EFE4D3"></i><i style="background:#B0201B"></i><i style="background:#8699A5"></i><i style="background:#BF8B36"></i></div><b>Living room</b><br>Bone, red, blue, ochre</div>
+<div class="room"><div class="bar"><i style="background:#EFE4D3"></i><i style="background:#B0201B"></i><i style="background:#C8603A"></i><i style="background:#BF8B36"></i></div><b>Entry</b><br>Bone, red, terracotta, ochre</div>
+<div class="room"><div class="bar"><i style="background:#EFE4D3"></i><i style="background:#53726C"></i><i style="background:#4F7A45"></i><i style="background:#4B332B"></i></div><b>Bath</b><br>Bone, teal tile, green, dark cocoa</div>
+<div class="room"><div class="bar"><i style="background:#EFE4D3"></i><i style="background:#C8603A"></i><i style="background:#4F7A45"></i><i style="background:#8699A5"></i></div><b>Bedroom</b><br>Bone, terracotta, green, blue</div>
+</div>
+</section>
 <section id="g-Nosara"><h2>Nosara <small>42</small></h2><figure class="hd r5"><img loading="lazy" src="https://studiosaxe.com/wp-content/uploads/2022/11/StudioSaxe_RaintreeHouse_011_.jpg" alt="studiosaxe.com"><span class="tag">❤️ Fuck yes</span><figcaption>studiosaxe.com <a href="https://studiosaxe.com/projects/raintree-house/" target="_blank" rel="noopener">source</a></figcaption></figure><div class="col"><figure class="r5"><img loading="lazy" src="https://images.adsttc.com/media/images/5931/d658/e58e/ce0b/6200/0094/large_jpg/NomaMexico_2056.jpg?1496438348" alt="Noma México — Covered Dining Pavilion (2017 pop-up)"><span class="tag">❤️ Fuck yes</span><figcaption>Noma México — Covered Dining Pavilion (2017 pop-up) <a href="https://www.archdaily.com/872813/noma-mexico-la-metropolitana-plus-studio-arq" target="_blank" rel="noopener">source</a></figcaption></figure>
 <figure class="r5"><img loading="lazy" src="https://images.dwell.com/photos-6191803854900514816/6405346534127611904-large/x.jpg" alt="Moveable Walls Amplify Sublime Views For This Costa Rican Ho"><span class="tag">❤️ Fuck yes</span><figcaption>Moveable Walls Amplify Sublime Views For This Costa Rican Ho <a href="https://www.dwell.com/article/costa-rican-home-studio-saxe-369bc144-464d824f" target="_blank" rel="noopener">source</a></figcaption></figure>
 <figure class="r5"><img loading="lazy" src="https://studiosaxe.com/wp-content/uploads/2021/06/StudioSaxe_NAIA2_Web_191-1400x875.jpg" alt="studiosaxe.com"><span class="tag">❤️ Fuck yes</span><figcaption>studiosaxe.com <a href="https://studiosaxe.com/projects/naia-two/" target="_blank" rel="noopener">source</a></figcaption></figure>
