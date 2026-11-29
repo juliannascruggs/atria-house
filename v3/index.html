@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<meta name="site-version" content="1795936730">
-<script>(function(){var cur="1795936730";function chk(){fetch(location.href.split("#")[0],{cache:"reload"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/name="site-version" content="(\d+)"/);if(m&&m[1]!==cur&&!sessionStorage.getItem("sv"+m[1])){sessionStorage.setItem("sv"+m[1],"1");location.reload()}}).catch(function(){})}chk();setInterval(chk,60000);document.addEventListener("visibilitychange",function(){if(!document.hidden)chk()})})();</script>
+<meta name="site-version" content="1795971121">
+<script>(function(){var cur="1795971121";function chk(){fetch(location.href.split("#")[0],{cache:"reload"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/name="site-version" content="(\d+)"/);if(m&&m[1]!==cur&&!sessionStorage.getItem("sv"+m[1])){sessionStorage.setItem("sv"+m[1],"1");location.reload()}}).catch(function(){})}chk();setInterval(chk,60000);document.addEventListener("visibilitychange",function(){if(!document.hidden)chk()})})();</script>
 <title>v3 · Atria House · the yeses</title>
 <style>
 :root{--bone:#EFE4D3;--mush:#B09C8A;--terra:#C8603A;--ochre:#BF8B36;--cocoa:#4B332B;--ox:#B0201B;--moss:#4F7A45;--blue:#8699A5}
@@ -255,7 +255,7 @@ function swb(){sws.forEach(function(sw){if(!sw.dataset.k)return;var b=sw.querySe
  if(!v){if(b)b.remove()}else{if(!b){b=document.createElement("span");b.className="badge";sw.appendChild(b)}b.textContent=EMO[v]+" "+WORDS[v]}
  if(!notes[sw.dataset.k]){if(c)c.remove()}else if(!c){c=document.createElement("span");c.className="cbadge";c.textContent="💬";sw.appendChild(c)}})}
 function badges(){swb();imgs.forEach(function(im){if(/AI recolor/.test(im.alt)&&!im.parentNode.querySelector(".aitag")){var t=document.createElement("span");t.className="aitag";t.textContent="AI recolor";im.parentNode.appendChild(t)}var w=im.parentNode,b=w.querySelector(".badge"),c=w.querySelector(".cbadge"),v=lvl(votes[im.dataset.k]);
- if(!v){if(b)b.remove()}else{if(!b){b=document.createElement("span");b.className="badge";w.appendChild(b)}b.textContent=EMO[v]+" "+WORDS[v]}
+ if(!v){if(b)b.remove()}else{if(!b){b=document.createElement("span");b.className="badge";w.appendChild(b)}b.textContent=EMO[v];b.title=WORDS[v]}
  if(!notes[im.dataset.k]){if(c)c.remove()}else if(!c){c=document.createElement("span");c.className="cbadge";c.textContent="💬";w.appendChild(c)}})}
 function paint(){var v=lvl(votes[cur]);if(v){rs.value=v;rs.classList.remove("unset");rl.textContent=EMO[v]+" "+WORDS[v]}else{rs.value=3;rs.classList.add("unset");rl.textContent="Not rated yet. Slide to rate."}}
 function nl(k){var n=notes[k];return Array.isArray(n)?n:(n?[n]:[])}
@@ -301,6 +301,6 @@ lb.querySelector("img").addEventListener("click",function(e){e.stopPropagation()
 lb.addEventListener("click",function(){lb.classList.remove("on")});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on")});
 load();setInterval(load,20000);
-})();</script><script>document.getElementById("cp").addEventListener("click",function(){var b=this,t=document.getElementById("pt").textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent="Copied"},function(){var r=document.createRange();r.selectNodeContents(document.getElementById("pt"));var s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand("copy");b.textContent="Copied"});setTimeout(function(){b.textContent="Copy prompt"},2000)});</script><style>.notes{font:16px/1.55 system-ui;max-width:760px;padding-left:20px;margin:4px 0 0}.notes li{margin:3px 0}.nh{font:600 13px/1 system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--ochre);margin:22px 0 6px}.copy{margin-top:16px;background:var(--bone);color:var(--cocoa);border:0;border-radius:999px;padding:11px 20px;font:600 15px system-ui;cursor:pointer}#pt{white-space:pre-wrap}</style>
+})();</script><script>document.getElementById("cp").addEventListener("click",function(){var b=this,t=document.getElementById("pt").textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent="Copied"},function(){var r=document.createRange();r.selectNodeContents(document.getElementById("pt"));var s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand("copy");b.textContent="Copied"});setTimeout(function(){b.textContent="Copy prompt"},2000)});</script><style>.notes{font:16px/1.55 system-ui;max-width:760px;padding-left:20px;margin:4px 0 0}.notes li{margin:3px 0}.nh{font:600 13px/1 system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--ochre);margin:22px 0 6px}.copy{margin-top:16px;background:var(--bone);color:var(--cocoa);border:0;border-radius:999px;padding:11px 20px;font:600 15px system-ui;cursor:pointer}#pt{white-space:pre-wrap}.pw .badge{background:none;padding:0;border-radius:0;font-size:22px;line-height:1;top:8px;right:8px;text-shadow:0 1px 3px rgba(0,0,0,.45)}</style>
 </body>
 </html>
